@@ -1,0 +1,54 @@
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* COLORES DE MARCA */
+:root {
+  --verde-hoffman: #2f6f3e; /* verde tipo John Deere */
+  --gris-oscuro: #333;
+}
+
+/* HEADER */
+.header {
+  background-color: var(--verde-hoffman);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* SECCIÓN CONTACTO */
+.contacto {
+  padding: 40px 20px;
+}
+
+.contacto h2 {
+  color: var(--verde-hoffman);
+  margin-bottom: 20px;
+}
+
+.contacto a {
+  color: var(--gris-oscuro);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* BOTÓN WHATSAPP FLOTANTE */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #25d366;
+  color: white;
+  font-size: 26px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 60px;
+  text-decoration: none;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
